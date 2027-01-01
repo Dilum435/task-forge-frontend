@@ -1,4 +1,5 @@
 import { users } from "../mockData";
+import { Link } from "react-router-dom";
 
 const UserTable = () => {
     return (
@@ -18,7 +19,11 @@ const UserTable = () => {
                 <tbody>
                     {users.map((user) => (
                         <tr key={user.id}>
-                            <td>{user.name}</td>
+                            <td>
+                                <Link to={`/admin/users/${user.id}`}>
+                                    {user.name}
+                                </Link>
+                            </td>
                             <td>{user.email}</td>
                             <td>{user.role}</td>
                             <td>{user.status}</td>
