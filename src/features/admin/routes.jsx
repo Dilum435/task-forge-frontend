@@ -4,16 +4,16 @@ import DashboardPage from "./pages/DashboardPage";
 import UsersPage from "./pages/UsersPage";
 import SystemInfoPage from "./pages/SystemInfoPage";
 import ActivityLogsPage from "./pages/ActivityLogsPage";
-import ProjectsPage from "./pages/ProjectsPage";
+import ProjectsPage from "./pages/ProjectPage";
 
 const AdminRoutes = () => {
     return (
         <Routes>
-            <Route path="/admin" element={<DashboardPage />} />
-            <Route path="/admin/users" element={<UsersPage />} />
-            <Route path="/admin/config" element={<SystemInfoPage />} />
-            <Route path="/admin/logs" element={<ActivityLogsPage />} />
-            <Route path="/admin/projects" element={<ProjectsPage />} />
+            <Route index element={<DashboardPage />} />
+            <Route path="users" element={<UsersPage />} />
+            <Route path="config" element={<SystemInfoPage />} />
+            <Route path="logs" element={<ActivityLogsPage />} />
+            <Route path="projects" element={<ProjectsPage />} />
         </Routes>
     );
 };
