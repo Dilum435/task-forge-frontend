@@ -2,16 +2,13 @@ import React from "react";
 import "../Admin.css";
 import AdminSidebar from "../components/AdminSidebar";
 import AdminHeader from "../components/AdminHeader";
+import { projects } from "../mockData";
 
 const ProjectsPage = () => {
     const [search, setSearch] = React.useState("");
     const [statusFilter, setStatusFilter] = React.useState("All");
 
-    const projects = [
-        { id: 1, name: "TaskForge Development", owner: "John Doe", status: "Active", date: "2026-12-20" },
-        { id: 2, name: "University Management", owner: "Jane Smith", status: "Completed", date: "2026-12-15" },
-        { id: 3, name: "Research Project", owner: "Michael Brown", status: "Pending", date: "2026-12-10" }
-    ];
+
 
     const filteredProjects = projects.filter((project) =>
         project.name.toLowerCase().includes(search.toLowerCase()) &&
@@ -67,7 +64,7 @@ const ProjectsPage = () => {
                                         <td>{project.name}</td>
                                         <td>{project.owner}</td>
                                         <td>{project.status}</td>
-                                        <td>{project.date}</td>
+                                        <td>{project.createdAt}</td>
                                     </tr>
                                 ))}
 

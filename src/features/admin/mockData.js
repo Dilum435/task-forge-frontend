@@ -55,3 +55,26 @@ export const systemInfo = {
     version: "1.0.0",
     status: "Operational",
 };
+export const projects = [
+    {
+        id: 1,
+        name: "TaskForge Development",
+        owner: "John Doe",
+        status: "Active",
+        createdAt: "2026-12-20"
+    },
+    {
+        id: 2,
+        name: "University Management",
+        owner: "Jane Smith",
+        status: "Completed",
+        createdAt: "2026-12-15"
+    },
+    {
+        id: 3,
+        name: "Research Project",
+        owner: "Michael Brown",
+        status: "Pending",
+        createdAt: "2026-12-10"
+    }
+];
