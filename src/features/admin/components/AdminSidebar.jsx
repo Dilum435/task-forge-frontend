@@ -1,4 +1,5 @@
-import React from "react";
+
+import { NavLink } from "react-router-dom";
 
 const AdminSidebar = () => {
     return (
@@ -8,11 +9,11 @@ const AdminSidebar = () => {
             <p className="sidebar-label">ADMIN MENU</p>
 
             <nav>
-                <a href="/admin">Dashboard</a>
-                <a href="/admin/users">User Management</a>
-                <a href="/admin/projects">Projects</a>
-                <a href="/admin/config">System Configuration</a>
-                <a href="/admin/logs">Activity Logs</a>
+                <NavLink to="/admin" end>Dashboard</NavLink>
+                <NavLink to="/admin/users">User Management</NavLink>
+                <NavLink to="/admin/projects">Projects</NavLink>
+                <NavLink to="/admin/config">System Configuration</NavLink>
+                <NavLink to="/admin/logs">Activity Logs</NavLink>
             </nav>
         </aside>
     );

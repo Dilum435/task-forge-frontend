@@ -117,15 +117,15 @@
     overflow-x: auto;
 }
 
-table {
+.admin-dashboard table {
     width: 100%;
     border-collapse: collapse;
     background: white;
     margin-top: 15px;
 }
 
-th,
-td {
+.admin-dashboard th,
+.admin-dashboard td {
     padding: 15px;
     text-align: left;
     border-bottom: 1px solid #e2e8f0;
@@ -142,4 +142,19 @@ td {
 
 tr:hover {
     background: #f8fafc;
+}
+
+.admin-layout {
+    display: flex;
+}
+
+@media (max-width: 768px) {
+    .admin-layout {
+        flex-direction: column;
+    }
+
+    .admin-sidebar {
+        width: auto;
+        min-height: 0;
+    }
 }

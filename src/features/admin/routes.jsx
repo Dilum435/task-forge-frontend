@@ -4,7 +4,7 @@ import DashboardPage from "./pages/DashboardPage";
 import UsersPage from "./pages/UsersPage";
 import SystemInfoPage from "./pages/SystemInfoPage";
 import ActivityLogsPage from "./pages/ActivityLogsPage";
-import ProjectsPage from "./pages/ProjectsPage";
+import ProjectsPage from "./pages/ProjectPage";
 
 const AdminRoutes = () => {
     return (

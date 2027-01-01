@@ -1,4 +1,4 @@
-import React from "react";
+
 import "../Admin.css";
 import AdminSidebar from "../components/AdminSidebar";
 import AdminHeader from "../components/AdminHeader";
@@ -6,7 +6,7 @@ import { systemInfo } from "../mockData";
 
 const SystemInfoPage = () => {
     return (
-        <div style={{ display: "flex" }}>
+        <div className="admin-layout">
             <AdminSidebar />
 
             <div style={{ flex: 1 }}>
